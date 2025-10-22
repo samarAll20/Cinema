@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cinema>
+    <film id="f1" type="Action">
+        <titre>Force 5</titre>
+        <annee>2024</annee>
+        <realisateur>Ali Ben</realisateur>
+    </film>
+
+    <film id="f2" type="Drame">
+        <titre>Le Chemin</titre>
+        <annee>2023</annee>
+        <realisateur>Salma Trabelsi</realisateur>
+    </film>
+
+    <producteur>
+        <nom>Hichem Prod</nom>
+        <film>f1</film>
+    </producteur>
+
+    <producteur>
+        <nom>Mouna Films</nom>
+        <film>f2</film>
+    </producteur>
+</cinema>
